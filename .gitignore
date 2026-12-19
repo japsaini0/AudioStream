@@ -1,0 +1,22 @@
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# IDE / Editor
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
